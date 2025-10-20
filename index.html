@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T&eacute;cs&#337;i Magyar Tannyelv&#369; Reform&aacute;tus L&iacute;ceum</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f7;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+
+    nav {
+      background-color: #388e3c;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      display: none;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #c8e6c9;
+      color: #2e7d32;
+    }
+
+    select {
+      padding: 8px;
+      font-size: 1em;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    .contact-info p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="liceumlogo.png" width="200" height="200">
+    <h1>T&eacute;cs&#337;i Magyar Tannyelv&#369; Reform&aacute;tus L&iacute;ceum</h1>
+    <p>Utaid, Uram, ismertesd meg velem.</p>
+    <p>Zsolt. 25,4</p>
+  </header>
+
+  <nav>
+    <a href="#about">R&oacute;lunk</a>
+    <a href="#news">H&iacute;rek</a>
+    <a href="#timetable">&Oacute;rarend</a>
+    <a href="#staff">Tan&aacute;raink</a>
+    <a href="#contact">El&eacute;reht&#337;s&eacute;gek</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>Iskol&aacute;nkr&oacute;l</h2>
+      <p> &Uuml;dv&ouml;z&ouml;lj&uuml;k az int&eacute;zm&eacute;ny&uuml;nk weboldal&aacute;n!</p>
+      <p>A Técsői Magyar Tannyelvű Református Líceum célja keresztyén erkölcsre, tudásra,
+      nemzeti értékeink megőrzésére és ápolására nevelni Isten igéje szerint:</p>
+
+      <blockquote>
+      <p>
+        „Éppen ezért minden igyekezetetekkel törekedjetek arra, hogy a hitetekben mutassátok meg az igaz emberséget,
+        az igaz emberségben ismeretet, az ismeretben önuralmat, az önuralomban állhatatosságot, az állhatatosságban kegyességet,
+        a kegyességben testvéri szeretetet, a testvéri szeretetben pedig minden ember iránti szeretetet.”
+      </p>
+      <footer>— <cite>2 Pt 1,5–7</cite></footer>
+    </blockquote>
+    </section>
+
+    <section id="news" class="news">
+      <h2>Legut&oacute;bbi h&iacute;reink</h2>
+      <article>
+        <h3>📚 Back to School Week</h3>
+        <p>Our new school year begins on September 1st! We’re excited to welcome our students and introduce some exciting new programs.</p>
+      </article>
+      <article>
+        <h3>🏆 Science Fair Winners</h3>
+        <p>Congratulations to our 8th graders for their innovative projects at the regional science fair!</p>
+      </article>
+    </section>
+
+    <section id="timetable">
+      <h2>Heti &oacute;rarend</h2>
+      <label for="gradeSelect"><strong>V&aacute;lassz oszt&aacute;lyt:</strong></label>
+      <select id="gradeSelect" onchange="showTimetable()">
+        <option value="">-- V&aacute;lassz oszt&aacute;lyt --</option>
+        <option value="grade5">5. oszt&aacute;ly</option>
+         <option value="grade6">6. oszt&aacute;ly</option>
+          <option value="grade7">7. oszt&aacute;ly</option>
+           <option value="grade8">8. oszt&aacute;ly</option>
+            <option value="grade9">9. oszt&aacute;ly</option>
+             <option value="grade10">10. oszt&aacute;ly</option>
+              <option value="grade11">11. oszt&aacute;ly</option>
+      </select>
+
+
+      <!--Grade 5-->
+
+      <table id="grade5">
+        <thead>
+          <tr>
+          <th>Nap</th><th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th><th>6.</th><th>7.</th><th>8.</th>
+          </tr>
+             <tr><td>H&eacute;tf&#337;</td><td>Testnevel&eacute;s</td><td>Matematika</td><td>Ukr&aacute;n nyelv</td><td>Magyar nyelv</td><td>Zene</td><td>Angol</td><td>Bibliaismeret</td><td></td></tr>
+          <tr><td>Kedd</td><td>Informatika</td><td>Ukr&aacute;n nyelv</td><td>Irodalom</td><td>Matematika</td><td>Ukr. irodalom</td><td>Term&eacute;szetismeret</td><td>Biol&oacute;gia (f)</td><td></td></tr>
+          <tr><td>Szerda</td><td>Testnevel&eacute;s</td><td>Matematika</td><td>Angol</td><td>Matematika</td><td>Magyar nyelv</td><td>Munka</td><td></td><td></td></tr>
+          <tr><td>Cs&uuml;t&ouml;rt&ouml;k</td><td>Term&eacute;szetismeret</td><td>Testnevel&eacute;s</td><td>Informatika</td><td>Ukr&aacute;n nyelv</td><td>Ukr. irodalom</td><td>Matematika</td><td></td><td></td></tr>
+          <tr><td>P&eacute;ntek</td><td>Irodalom</td><td>Ukr&aacute;n nyelv</td><td>T&ouml;rt&eacute;nelem</td><td>Munka</td><td>Rajz</td><td>Eg&eacute;szs&eacute;gtan</td><td></td><td></td></tr>
+        </tbody>
+        </thead>
+      </table>
+
+
+
+
+
+
+
+
+
+      <!-- Grade 6 -->
+      <table id="grade6">
+        <thead>
+          <tr>
+            <th>Nap</th><th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th><th>6.</th><th>7.</th><th>8.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>H&eacute;tf&#337</td><td>Matematika</td><td>Informatika</td><td>Angol</td><td>Ukr. irodalom</td><td>Term&eacute;szetismeret</td><td>Magyar nyelv</td><td>Zene</td><td></td></tr>
+          <tr><td>Kedd</td><td>Matematika</td><td>Informatika</td><td>T&ouml;rt&eacute;nelem</td><td>F&ouml;ldrajz</td><td>Testnevel&eacute;s</td><td>Magyar nyelv</td><td>Munka</td><td></td></tr>
+          <tr><td>Szerda</td><td>Matematika</td><td>Ukr&aacute;n nyelv</td><td>Informatika</td><td>Irodalom</td><td>Angol</td><td>T&ouml;rt&eacute;nelem</td><td>Angol</td><td></td></tr>
+          <tr><td>Cs&uuml;t&ouml;rt&ouml;k</td><td>Ukr&aacute;n nyelv</td><td>Testnevel&eacute;s</td><td>Ukr. irodalom</td><td>Term&eacute;szetismeret</td><td>Magyar nyelv</td><td>Munka</td><td>Eg&eacute;szs&eacute;gtan</td><td></td></tr>
+          <tr><td>P&eacute;ntek</td><td>Matematika</td><td>Testnevel&eacute;s</td><td>Matematika</td><td>Ukr&aacute;n nyelv</td><td>Ukr&aacute;n nyelv</td><td>Rajz</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <!-- Grade 7 -->
+      <table id="grade7">
+        <thead>
+          <tr>
+            <th>Nap</th><th>1.</th><th>2.</th><th>3.</th><th>4.</th><th>5.</th><th>6.</th><th>7.</th><th>8.</th>
+          </tr>
+        </thead>
+        <tbody>
+           <tr><td>H&eacute;tf&#337</td><td>Ukr&aacute;n nyelv</td><td>Ukr. irodalom</td><td>Testnevel&eacute;s</td><td>F&ouml;ldrajz</td><td>T&ouml;rt&eacute;nelem</td><td>Biol&oacute;gia</td><td>Zene</td><td></td></tr>
+          <tr><td>Kedd</td><td>Biol&oacute;gia</td><td>Algebra</td><td>Informatika</td><td>K&eacute;mia</td><td>Angol</td><td>Magyar nyelv</td><td>Munka</td><td>Bibliaismeret</td></tr>
+          <tr><td>Szerda</td><td>Ukr&aacute;n nyelv</td><td>Informatika</td><td>M&eacute;rtan</td><td>Fizika</td><td>Magyar nyelv</td><td>Irodalom</td><td>Rajz</td><td>Biol&oacute;gia (f)</td></tr>
+          <tr><td>Cs&uuml;t&ouml;rt&ouml;k</td><td>Testnevel&eacute;s</td><td>Biol&oacute;gia</td><td>T&ouml;rt&eacute;nelem</td><td>Ukr&aacute;n nyelv</td><td>Eg&eacute;szs&eacute;gtan</td><td>Irodalom</td><td>Ukr. irodalom</td><td></td></tr>
+          <tr><td>P&eacute;ntek</td><td>F&ouml;ldrajz</td><td>Fizika</td><td>Testnevel&eacute;s</td><td>Algebra</td><td>M&eacute;rtan</td><td>Angol</td><td></td><td></td></tr>
+        </tbody>
+      </table>
+
+      <!-- Grade 8 -->
+      <table id="grade8">
+        <thead>
+          <tr>
+            <th>Day</th><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th><th>5th</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Monday</td><td>English</td><td>History</td><td>Math</td><td>Science</td><td>Geography</td></tr>
+          <tr><td>Tuesday</td><td>Math</td><td>PE</td><td>English</td><td>Chemistry</td><td>IT</td></tr>
+          <tr><td>Wednesday</td><td>History</td><td>Math</td><td>Science</td><td>Geography</td><td>Art</td></tr>
+          <tr><td>Thursday</td><td>Math</td><td>Physics</td><td>English</td><td>History</td><td>Music</td></tr>
+          <tr><td>Friday</td><td>Science</td><td>Geography</td><td>Math</td><td>PE</td><td>English</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="staff">
+      <h2>Tan&aacute;raink</h2>
+      <div class="teachers">
+        <div class="teacher">
+          <img src="https://via.placeholder.com/100" alt="Teacher 1">
+          <h4>Ms. Johnson</h4>
+          <p>English & Literature</p>
+        </div>
+        <div class="teacher">
+          <img src="https://via.placeholder.com/100" alt="Teacher 2">
+          <h4>Mr. Smith</h4>
+          <p>Mathematics</p>
+        </div>
+        <div class="teacher">
+          <img src="https://via.placeholder.com/100" alt="Teacher 3">
+          <h4>Mrs. Carter</h4>
+          <p>Science</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-info">
+      <h2>El&eacute;rhet&#337;s&eacute;geink</h2>
+      <p><strong>C&iacute;m:</strong> Leonid Kadenyuk u. 11, T&eacute;cs&#337;, 90500</p>
+      <p><strong>Email:</strong> liceum@tyachiv.net.ua</p>
+      <p><strong>Mobil:</strong> +380 (68) 143 7832</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 T&eacute;cs&#337;i Magyar Tannyelv&#369; Reform&aacute;tus L&iacute;ceum | Minden jog fenntartva</p>
+  </footer>
+
+  <script>
+    function showTimetable() {
+      const selected = document.getElementById("gradeSelect").value;
+      const tables = document.querySelectorAll("#timetable table");
+      tables.forEach(table => {
+        table.style.display = (table.id === selected) ? "table" : "none";
+      });
+    }
+  </script>
+
+</body>
+</html>
